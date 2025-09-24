@@ -1,0 +1,8 @@
+com\example\profile\ProfileResponse.class
+com\example\profile\ProfileRepository.class
+com\example\profile\ValidationExceptionHandler.class
+com\example\profile\ProfileCrudApplication.class
+com\example\profile\ProfileRequest.class
+com\example\profile\ProfileService.class
+com\example\profile\Profile.class
+com\example\profile\ProfileController.class
